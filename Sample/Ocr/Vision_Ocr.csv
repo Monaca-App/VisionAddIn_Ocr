@@ -1,6 +1,12 @@
-ï»¿COMMAND, "Vision_Ocr", "RESULT"
-; éŠ˜æ¿ãƒ»æ¶²æ™¶å°å­— OCR æ–‡å­—èªè­˜ã‚µãƒ³ãƒ—ãƒ«
-,PARAM, IMG_DIR, Text, "ãƒ†ã‚¹ãƒˆç”»åƒãƒ•ã‚©ãƒ«ãƒ€", "FILE:.\TestImages"
+; ==============================================================================
+; Vision Macro Script: Vision_Ocr
+; ¶¬AI: Antigravity (Gemini 4 Carbon (Medium))
+; ==============================================================================
+
+COMMAND, "Vision_Ocr", "RESULT"
+; –Á”ÂE‰t»ˆóš OCR •¶š”F¯ƒTƒ“ƒvƒ‹
+,PARAM, IMG_DIR, Text, "ƒeƒXƒg‰æ‘œƒtƒHƒ‹ƒ_", "FILE:.\TestImages"
+
 ,SEQUENCE, 010, Cam_Open, "$IMG_DIR$", "640x480", "Cam_Ocr"
 ,SEQUENCE, 020, Cam_SetROI, "ROI_MAIN", "0.15,0.15,0.70,0.70"
 ,SEQUENCE, 030, Cam_Capture, "FRAME_1"

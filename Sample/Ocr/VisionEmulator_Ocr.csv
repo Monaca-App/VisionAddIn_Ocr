@@ -1,0 +1,19 @@
+; ==============================================================================
+; Vision Macro Script: VisionEmulator_Ocr
+; 目的: VisionEmulator 仮想銘板カメラ (Port 18106) と連携したOCR文字認識サンプル
+; 生成AI: Antigravity
+; ==============================================================================
+
+COMMAND, "VisionEmulator_Ocr", "RESULT"
+; VisionEmulator 連携 液晶・銘板印字 OCR＋正規表現抽出サンプル
+,PARAM, CAM_URL, Text, "仮想カメラURL", "http://127.0.0.1:18106/snapshot.png"
+,PARAM, OCR_LANG, Text, "認識言語", "en"
+,PARAM, EXTRACT_REGEX, Text, "抽出正規表現", "LOT-[0-9]{6}"
+
+,SEQUENCE, 010, Cam_Open, "$CAM_URL$", "640x480", "Vision_Ocr_Cam"
+,SEQUENCE, 020, Cam_SetROI, "ROI_LABEL", "0.10,0.30,0.80,0.40"
+,SEQUENCE, 030, Cam_Capture, "FRAME_1"
+,SEQUENCE, 040, Vis_Ocr, "ROI_LABEL", "$OCR_LANG$", "$EXTRACT_REGEX$"
+,SEQUENCE, 050, Cam_PasteToCell, "G10:K20", "ANNOTATED", "FIT"
+,SEQUENCE, 060, Cam_Close
+,SEQUENCE, 070, Exit
