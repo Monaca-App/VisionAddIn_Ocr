@@ -3,7 +3,7 @@
   <Source Mode="MJPEG" Path="http://127.0.0.1:18106/snapshot.png" />
   <Camera AutoExposure="false" ExposureValue="-6" AutoWhiteBalance="false" WhiteBalanceKelvin="5000" AutoFocus="false" FocusValue="0.5" GainDb="0" PreferredWidth="640" PreferredHeight="480" />
   <Rois>
-    <Roi Name="ROI_LABEL" X="0.1" Y="0.3" Width="0.8" Height="0.4" Normalized="true" InspectionMode="BrightnessContrast" />
+    <Roi Name="ROI_LABEL" X="0.1" Y="0.3" Width="0.8" Height="0.4" Normalized="true" InspectionMode="Ocr" OcrLanguage="en" OcrRegex="LOT-[0-9]{6}" />
   </Rois>
   <Extensions Mode="Combined">
     <Extension FeatureId="ocr" />
