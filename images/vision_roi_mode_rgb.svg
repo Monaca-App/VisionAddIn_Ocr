@@ -86,14 +86,61 @@
   <rect x="552" y="108" width="230" height="130" fill="#15803D" stroke="#22C55E" stroke-width="2.5"/>
   <text x="667" y="176" font-size="14" font-weight="bold" fill="#DCFCE7" text-anchor="middle">RGB(32, 218, 45)</text>
 
-  <!-- 指標グラフ枠 -->
+  <!-- 指標グラフ枠 (HSV カラーグラフ + 許容色スウォッチ + RGB 許容ミニバー) -->
   <rect x="486" y="266" width="362" height="178" rx="6" fill="#1E293B" stroke="#475569"/>
-  <text x="500" y="288" font-size="11.5" font-weight="bold" fill="#93C5FD">R / G / B 許容レンジ ＆ 実測位置</text>
-  <rect x="530" y="304" width="290" height="14" rx="3" fill="#334155"/><rect x="538" y="304" width="56" height="14" fill="#991B1B"/><circle cx="566" cy="311" r="6" fill="#F87171"/>
-  <text x="500" y="315" font-size="11" fill="#FCA5A5">R</text>
-  <rect x="530" y="334" width="290" height="14" rx="3" fill="#334155"/><rect x="748" y="334" width="56" height="14" fill="#166534"/><circle cx="776" cy="341" r="6" fill="#4ADE80"/>
-  <text x="500" y="345" font-size="11" fill="#86EFAC">G</text>
-  <rect x="530" y="364" width="290" height="14" rx="3" fill="#334155"/><rect x="552" y="364" width="56" height="14" fill="#1E40AF"/><circle cx="580" cy="371" r="6" fill="#60A5FA"/>
-  <text x="500" y="375" font-size="11" fill="#93C5FD">B</text>
-  <text x="500" y="418" font-size="10.5" fill="#4ADE80">全成分 R=32 / G=218 / B=45 が許容範囲内 (OK)</text>
+  <text x="500" y="284" font-size="11" font-weight="bold" fill="#93C5FD">HSV カラーグラフ（RGB 許容範囲投影）＆ 実測色</text>
+
+  <!-- HSV カラーホイール (中心 cx=562, cy=352) -->
+  <g transform="translate(562,352)">
+    <path d="M 46,0 A 46,46 0 0,1 39.8,23" fill="none" stroke="#FF4000" stroke-width="11"/>
+    <path d="M 39.8,23 A 46,46 0 0,1 23,39.8" fill="none" stroke="#FFC000" stroke-width="11"/>
+    <path d="M 23,39.8 A 46,46 0 0,1 0,46" fill="none" stroke="#80FF00" stroke-width="11"/>
+    <path d="M 0,46 A 46,46 0 0,1 -23,39.8" fill="none" stroke="#00FF40" stroke-width="11"/>
+    <path d="M -23,39.8 A 46,46 0 0,1 -39.8,23" fill="none" stroke="#00FFC0" stroke-width="11"/>
+    <path d="M -39.8,23 A 46,46 0 0,1 -46,0" fill="none" stroke="#00BFFF" stroke-width="11"/>
+    <path d="M -46,0 A 46,46 0 0,1 -39.8,-23" fill="none" stroke="#0040FF" stroke-width="11"/>
+    <path d="M -39.8,-23 A 46,46 0 0,1 -23,-39.8" fill="none" stroke="#8000FF" stroke-width="11"/>
+    <path d="M -23,-39.8 A 46,46 0 0,1 0,-46" fill="none" stroke="#FF00FF" stroke-width="11"/>
+    <path d="M 0,-46 A 46,46 0 0,1 23,-39.8" fill="none" stroke="#FF0080" stroke-width="11"/>
+    <path d="M 23,-39.8 A 46,46 0 0,1 39.8,-23" fill="none" stroke="#FF0040" stroke-width="11"/>
+    <path d="M 39.8,-23 A 46,46 0 0,1 46,0" fill="none" stroke="#FF0000" stroke-width="11"/>
+    <!-- RGB 範囲投影 Hue 許容弧 -->
+    <path d="M -10,44.9 A 46,46 0 0,1 -36,28.6" fill="none" stroke="#FFFFFF" stroke-width="2.2"/>
+    <!-- 内側 SV 正三角形 -->
+    <polygon points="0,-35 -30.3,17.5 30.3,17.5" fill="#16A34A" opacity="0.85" stroke="#94A3B8" stroke-width="0.8"/>
+    <polygon points="0,-35 -30.3,17.5 0,17.5" fill="#000000" opacity="0.45"/>
+    <polygon points="0,-35 0,17.5 30.3,17.5" fill="#FFFFFF" opacity="0.35"/>
+    <!-- 許容 (S,V) ポリゴン -->
+    <polygon points="-9,-10 10,-10 5,-28 -4,-28" fill="#22C55E" fill-opacity="0.38" stroke="#4ADE80" stroke-width="1.6"/>
+    <!-- H / S / V 軸ラベル -->
+    <text x="-52" y="-36" font-size="9.5" font-weight="bold" fill="#E2E8F0">H</text>
+    <line x1="0" y1="14" x2="0" y2="-26" stroke="#FFFFFF" stroke-width="1.4"/>
+    <polygon points="0,-29 -3,-23 3,-23" fill="#FFFFFF"/>
+    <text x="-10" y="-4" font-size="9" font-weight="bold" fill="#FFFFFF">S</text>
+    <line x1="-24" y1="24" x2="22" y2="24" stroke="#E2E8F0" stroke-width="1.4"/>
+    <polygon points="26,24 20,21 20,27" fill="#E2E8F0"/>
+    <text x="-3" y="34" font-size="9" font-weight="bold" fill="#E2E8F0">V</text>
+    <!-- 実測色マーカー -->
+    <circle cx="-25.7" cy="38.1" r="4.5" fill="#22C55E" stroke="#FFFFFF" stroke-width="1.8"/>
+    <circle cx="-1" cy="-20" r="4.5" fill="#22C55E" stroke="#FFFFFF" stroke-width="1.8"/>
+  </g>
+
+  <!-- 右側サマリー＆RGB許容ミニバー -->
+  <text x="634" y="302" font-size="10" fill="#CBD5E1">許容範囲色 (暗/中/明)</text>
+  <rect x="634" y="306" width="30" height="16" rx="2" fill="#07C114" stroke="#94A3B8"/>
+  <rect x="667" y="306" width="30" height="16" rx="2" fill="#20DA2D" stroke="#94A3B8"/>
+  <rect x="700" y="306" width="30" height="16" rx="2" fill="#39F346" stroke="#94A3B8"/>
+  <text x="742" y="302" font-size="10" fill="#CBD5E1">実測色</text>
+  <rect x="742" y="306" width="94" height="16" rx="2" fill="#20DA2D" stroke="#FFFFFF"/>
+  <text x="634" y="338" font-size="10" fill="#E2E8F0" font-family="Consolas,monospace">S:71-97%  V:76-95%</text>
+  <text x="634" y="354" font-size="10" fill="#94A3B8" font-family="Consolas,monospace">Cur H:124° S:85% V:85%</text>
+
+  <!-- コンパクト R/G/B 許容レンジバー -->
+  <text x="634" y="376" font-size="10" fill="#FCA5A5">R</text>
+  <rect x="648" y="367" width="188" height="10" rx="2" fill="#334155"/><rect x="653" y="367" width="37" height="10" fill="#991B1B"/><circle cx="672" cy="372" r="4" fill="#FACC15"/>
+  <text x="634" y="394" font-size="10" fill="#86EFAC">G</text>
+  <rect x="648" y="385" width="188" height="10" rx="2" fill="#334155"/><rect x="790" y="385" width="37" height="10" fill="#166534"/><circle cx="808" cy="390" r="4" fill="#FACC15"/>
+  <text x="634" y="412" font-size="10" fill="#93C5FD">B</text>
+  <rect x="648" y="403" width="188" height="10" rx="2" fill="#334155"/><rect x="663" y="403" width="37" height="10" fill="#1E40AF"/><circle cx="681" cy="408" r="4" fill="#FACC15"/>
+  <text x="634" y="432" font-size="10" fill="#4ADE80">全成分 R=32 / G=218 / B=45 が許容範囲内 (OK)</text>
 </svg>

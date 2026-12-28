@@ -56,6 +56,9 @@
   <rect x="206" y="296" width="234" height="24" rx="4" fill="#FFFFFF" stroke="#94A3B8"/>
   <text x="216" y="312" font-size="11.5" fill="#0F172A">Auto（自動検出）</text>
   <text x="428" y="312" font-size="10" fill="#64748B">▼</text>
+  <rect x="40" y="334" width="14" height="14" rx="2" fill="#2563EB"/>
+  <text x="43" y="345" font-size="10" fill="#FFFFFF">✓</text>
+  <text x="60" y="345" font-size="11" fill="#334155">8bit マスク表示（bit0-6: a-g / bit7: DP）</text>
 
   <rect x="38" y="370" width="406" height="36" rx="5" fill="#FEFCE8" stroke="#FDE047"/>
   <text x="48" y="392" font-size="10.5" fill="#854D0E">💡 傾きベースラインと桁数設定がプレビューの桁分割ガイド線へ即時反映</text>
@@ -83,13 +86,14 @@
   <text x="667" y="192" font-size="52" font-weight="bold" fill="#FB923C" text-anchor="middle" letter-spacing="8">12.34</text>
   <line x1="524" y1="234" x2="810" y2="234" stroke="#F97316" stroke-width="3"/>
   <text x="530" y="122" font-size="10" fill="#FACC15">#1       #2       #3       #4  (水平化補正済 +18.0°)</text>
+  <text x="530" y="136" font-size="9.5" font-family="Consolas,monospace" fill="#67E8F9">0x06     0xDB     0x4F     0x66</text>
 
   <!-- 指標グラフ枠 -->
   <rect x="486" y="266" width="362" height="178" rx="6" fill="#1E293B" stroke="#475569"/>
-  <text x="500" y="290" font-size="11.5" font-weight="bold" fill="#93C5FD">桁別セグメント信頼度 ＆ 二値化品質</text>
-  <rect x="512" y="314" width="60" height="72" rx="4" fill="#16A34A"/><text x="542" y="356" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text>
-  <rect x="592" y="314" width="60" height="72" rx="4" fill="#16A34A"/><text x="622" y="356" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2.</text>
-  <rect x="672" y="314" width="60" height="72" rx="4" fill="#16A34A"/><text x="702" y="356" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text>
-  <rect x="752" y="314" width="60" height="72" rx="4" fill="#16A34A"/><text x="782" y="356" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text>
-  <text x="500" y="420" font-size="10.5" fill="#4ADE80">読取結果: "12.34" | 全 4 桁点灯コントラスト良好</text>
+  <text x="500" y="290" font-size="11.5" font-weight="bold" fill="#93C5FD">桁別セグメント読取 ＆ 8bit マスク (a-g + DP)</text>
+  <rect x="512" y="310" width="60" height="76" rx="4" fill="#16A34A"/><text x="542" y="348" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">1</text><text x="542" y="374" font-size="10" font-family="Consolas,monospace" fill="#CFFAFE" text-anchor="middle">0x06</text>
+  <rect x="592" y="310" width="60" height="76" rx="4" fill="#16A34A"/><text x="622" y="348" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">2.</text><text x="622" y="374" font-size="10" font-family="Consolas,monospace" fill="#CFFAFE" text-anchor="middle">0xDB</text>
+  <rect x="672" y="310" width="60" height="76" rx="4" fill="#16A34A"/><text x="702" y="348" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">3</text><text x="702" y="374" font-size="10" font-family="Consolas,monospace" fill="#CFFAFE" text-anchor="middle">0x4F</text>
+  <rect x="752" y="310" width="60" height="76" rx="4" fill="#16A34A"/><text x="782" y="348" font-size="16" font-weight="bold" fill="#FFFFFF" text-anchor="middle">4</text><text x="782" y="374" font-size="10" font-family="Consolas,monospace" fill="#CFFAFE" text-anchor="middle">0x66</text>
+  <text x="500" y="420" font-size="10" font-family="Consolas,monospace" fill="#4ADE80">読取: "12.34" | Mask:[0x06,0xDB,0x4F,0x66]</text>
 </svg>
