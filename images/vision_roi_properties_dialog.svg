@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 572" width="920" height="572">
   <defs>
     <style>
@@ -70,26 +70,39 @@
   <rect x="36" y="250" width="488" height="232" rx="4" fill="#ffffff" stroke="#94a3b8"/>
   <text x="50" y="274" class="f sec">■ LED 点灯・色判定パラメータ（スライダー双方向連動）</text>
 
-  <text x="52" y="306" class="f lbl">期待する LED 色:</text>
-  <rect x="196" y="290" width="210" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="204" y="306" class="f val">Green（緑点灯）</text>
+  <text x="52" y="296" class="f lbl">期待する LED 色:</text>
+  <rect x="196" y="280" width="210" height="23" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="204" y="296" class="f val">Green（緑点灯）/ RGB (Custom)</text>
 
-  <text x="52" y="344" class="f lbl">最小点灯強度 (0〜255):</text>
-  <rect x="196" y="328" width="90" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="204" y="344" class="mono val">70.0</text>
-  <line x1="298" y1="340" x2="496" y2="340" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
-  <line x1="298" y1="340" x2="352" y2="340" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="352" cy="340" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="52" y="328" class="f lbl">RGB:</text>
+  <text x="90" y="328" class="f sub">R:</text>
+  <rect x="106" y="312" width="52" height="22" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="114" y="327" class="mono val">22</text>
+  <text x="166" y="328" class="f sub">G:</text>
+  <rect x="182" y="312" width="52" height="22" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="190" y="327" class="mono val">163</text>
+  <text x="242" y="328" class="f sub">B:</text>
+  <rect x="258" y="312" width="52" height="22" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="266" y="327" class="mono val">74</text>
+  <rect x="322" y="311" width="84" height="24" rx="3" fill="#eff6ff" stroke="#3b82f6"/>
+  <text x="364" y="327" text-anchor="middle" class="f" style="font-size:10.5px;font-weight:700;fill:#1d4ed8;">Sample</text>
 
-  <text x="52" y="384" class="f lbl">色優勢マージン (0〜200):</text>
-  <rect x="196" y="368" width="90" height="24" rx="3" fill="#ffffff" stroke="#94a3b8"/>
-  <text x="204" y="384" class="mono val">15.0</text>
-  <line x1="298" y1="380" x2="496" y2="380" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
-  <line x1="298" y1="380" x2="328" y2="380" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="328" cy="380" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+  <text x="52" y="362" class="f lbl">最小点灯強度 (0〜255):</text>
+  <rect x="196" y="346" width="90" height="23" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="204" y="362" class="mono val">70.0</text>
+  <line x1="298" y1="358" x2="496" y2="358" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
+  <line x1="298" y1="358" x2="352" y2="358" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="352" cy="358" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
 
-  <text x="52" y="424" class="f hint">※ スライダーまたは数値入力を変更すると右側の視覚化モニターと</text>
-  <text x="64" y="440" class="f hint">ライブ判定結果へ即座に反映され、プロファイル XML へ自動保存されます。</text>
+  <text x="52" y="396" class="f lbl">色優勢マージン (0〜200):</text>
+  <rect x="196" y="380" width="90" height="23" rx="3" fill="#ffffff" stroke="#94a3b8"/>
+  <text x="204" y="396" class="mono val">15.0</text>
+  <line x1="298" y1="392" x2="496" y2="392" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
+  <line x1="298" y1="392" x2="328" y2="392" stroke="#2563eb" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="328" cy="392" r="7" fill="#2563eb" stroke="#ffffff" stroke-width="1.5"/>
+
+  <text x="52" y="432" class="f hint">※ RGB 数値指定・Sample 取込・右側グラフ上のドラッグ操作で即時連動。</text>
+  <text x="64" y="448" class="f hint">「適用」押下でアクティブ Excel シートの対応コマンドへ自動反映されます。</text>
 
   <!-- Footer Buttons -->
   <rect x="36" y="498" width="160" height="32" rx="4" fill="#ffffff" stroke="#94a3b8"/>
@@ -110,35 +123,56 @@
   <rect x="650" y="114" width="126" height="128" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4,3"/>
   <text x="574" y="250" class="mono" style="font-size:9px;fill:#cbd5e1;">Angle=0.0° | 200x180 px</text>
 
-  <!-- Bottom Section: Threshold & Live Measurement Graph + OK/NG Badge -->
+  <!-- Bottom Section: HSV Color Graph + Swatches + RGB Bars (Interactive) -->
   <rect x="554" y="284" width="318" height="234" rx="5" fill="#f8fafc" stroke="#cbd5e1"/>
-  <text x="564" y="304" class="f sec">■ しきい値 &amp; 実測グラフ</text>
+  <text x="564" y="304" class="f sec">■ しきい値 &amp; 実測グラフ（カーソル指定可）</text>
   <rect x="782" y="290" width="80" height="20" rx="4" fill="#dcfce7" stroke="#16a34a"/>
   <text x="822" y="304" text-anchor="middle" class="f ok">判定: OK</text>
 
-  <!-- RGB Bars with Min Intensity & Dominance Line -->
-  <text x="568" y="340" class="mono sub">R: 28</text>
-  <rect x="614" y="328" width="234" height="16" rx="2" fill="#e2e8f0"/>
-  <rect x="614" y="328" width="26" height="16" rx="2" fill="#ef4444"/>
+  <!-- HSV Color Wheel (cx=632, cy=386) -->
+  <g transform="translate(632,386)">
+    <path d="M 52,0 A 52,52 0 0,1 45,26" fill="none" stroke="#FF4000" stroke-width="12"/>
+    <path d="M 45,26 A 52,52 0 0,1 26,45" fill="none" stroke="#FFC000" stroke-width="12"/>
+    <path d="M 26,45 A 52,52 0 0,1 0,52" fill="none" stroke="#80FF00" stroke-width="12"/>
+    <path d="M 0,52 A 52,52 0 0,1 -26,45" fill="none" stroke="#00FF40" stroke-width="12"/>
+    <path d="M -26,45 A 52,52 0 0,1 -45,26" fill="none" stroke="#00FFC0" stroke-width="12"/>
+    <path d="M -45,26 A 52,52 0 0,1 -52,0" fill="none" stroke="#00BFFF" stroke-width="12"/>
+    <path d="M -52,0 A 52,52 0 0,1 -45,-26" fill="none" stroke="#0040FF" stroke-width="12"/>
+    <path d="M -45,-26 A 52,52 0 0,1 -26,-45" fill="none" stroke="#8000FF" stroke-width="12"/>
+    <path d="M -26,-45 A 52,52 0 0,1 0,-52" fill="none" stroke="#FF00FF" stroke-width="12"/>
+    <path d="M 0,-52 A 52,52 0 0,1 26,-45" fill="none" stroke="#FF0080" stroke-width="12"/>
+    <path d="M 26,-45 A 52,52 0 0,1 45,-26" fill="none" stroke="#FF0040" stroke-width="12"/>
+    <path d="M 45,-26 A 52,52 0 0,1 52,0" fill="none" stroke="#FF0000" stroke-width="12"/>
+    <path d="M 0,52 A 52,52 0 0,1 -45,26" fill="none" stroke="#FFFFFF" stroke-width="2.4"/>
+    <polygon points="0,-38 -33,19 33,19" fill="#16A34A" opacity="0.88" stroke="#94A3B8" stroke-width="0.8"/>
+    <polygon points="0,-38 -33,19 0,19" fill="#000000" opacity="0.45"/>
+    <polygon points="0,-38 0,19 33,19" fill="#FFFFFF" opacity="0.35"/>
+    <polygon points="-15,-5 17,-5 8,-28 -7,-28" fill="#22C55E" fill-opacity="0.35" stroke="#16A34A" stroke-width="1.6"/>
+    <text x="-58" y="-42" class="f" style="font-size:10px;font-weight:700;fill:#0f172a;">H</text>
+    <text x="-10" y="-4" class="f" style="font-size:9.5px;font-weight:700;fill:#ffffff;">S</text>
+    <text x="-3" y="34" class="f" style="font-size:9.5px;font-weight:700;fill:#0f172a;">V</text>
+    <circle cx="-29" cy="43" r="4.5" fill="#16A34A" stroke="#FFFFFF" stroke-width="1.8"/>
+    <circle cx="-2" cy="-22" r="4.5" fill="#16A34A" stroke="#FFFFFF" stroke-width="1.8"/>
+  </g>
 
-  <text x="568" y="368" class="mono sub">G: 212</text>
-  <rect x="614" y="356" width="234" height="16" rx="2" fill="#e2e8f0"/>
-  <rect x="614" y="356" width="194" height="16" rx="2" fill="#22c55e"/>
+  <!-- Right Swatches & HSV Metrics -->
+  <text x="716" y="330" class="f sub">期待: Green</text>
+  <rect x="716" y="336" width="142" height="18" rx="3" fill="#16a34a" stroke="#475569"/>
+  <text x="716" y="370" class="f sub">実測色</text>
+  <rect x="716" y="376" width="142" height="18" rx="3" fill="#22c55e" stroke="#475569"/>
+  <text x="716" y="410" class="mono sub">H:134° S:86%</text>
+  <text x="716" y="424" class="mono sub">V:61%  Y:104</text>
+  <text x="716" y="440" class="mono sub">MinI:70  Mgn:+15</text>
 
-  <text x="568" y="396" class="mono sub">B: 44</text>
-  <rect x="614" y="384" width="234" height="16" rx="2" fill="#e2e8f0"/>
-  <rect x="614" y="384" width="40" height="16" rx="2" fill="#3b82f6"/>
-
-  <!-- Min Intensity Reference Line (70/255) -->
-  <line x1="678" y1="322" x2="678" y2="408" stroke="#f59e0b" stroke-width="2" stroke-dasharray="4,2"/>
-  <text x="682" y="416" class="f" style="font-size:8.5px;fill:#b45309;font-weight:700;">最小点灯強度=70 / マージン=+15</text>
-
-  <!-- Color Swatches Comparison -->
-  <text x="568" y="446" class="f sub">色見本比較（期待色 vs 実測平均 RGB）:</text>
-  <rect x="568" y="456" width="46" height="32" rx="4" fill="#22c55e" stroke="#475569"/>
-  <text x="591" y="502" text-anchor="middle" class="f hint">期待: Green</text>
-  <rect x="634" y="456" width="46" height="32" rx="4" fill="#1cd42c" stroke="#475569"/>
-  <text x="657" y="502" text-anchor="middle" class="f hint">実測平均</text>
-  <text x="698" y="476" class="mono sub">RGB(28, 212, 44)</text>
-  <text x="698" y="492" class="mono sub">Y=144.2  σ=19.8</text>
+  <!-- Compact RGB Bars with Draggable MinI Line -->
+  <text x="566" y="468" class="mono sub">R</text>
+  <rect x="582" y="458" width="246" height="10" rx="2" fill="#e2e8f0"/><rect x="582" y="458" width="22" height="10" rx="2" fill="#ef4444"/>
+  <text x="834" y="468" class="mono sub">21</text>
+  <text x="566" y="484" class="mono sub">G</text>
+  <rect x="582" y="474" width="246" height="10" rx="2" fill="#e2e8f0"/><rect x="582" y="474" width="150" height="10" rx="2" fill="#22c55e"/>
+  <text x="834" y="484" class="mono sub">156</text>
+  <text x="566" y="500" class="mono sub">B</text>
+  <rect x="582" y="490" width="246" height="10" rx="2" fill="#e2e8f0"/><rect x="582" y="490" width="52" height="10" rx="2" fill="#3b82f6"/>
+  <text x="834" y="500" class="mono sub">54</text>
+  <line x1="650" y1="456" x2="650" y2="502" stroke="#0f172a" stroke-width="2"/>
 </svg>

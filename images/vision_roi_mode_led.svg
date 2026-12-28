@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8"?>
+<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="880" height="480" font-family="'Meiryo UI','Yu Gothic UI','Segoe UI',sans-serif">
   <defs>
     <filter id="sh" x="-4%" y="-4%" width="108%" height="108%">
@@ -42,25 +42,38 @@
   <rect x="26" y="174" width="430" height="244" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
   <rect x="26" y="174" width="430" height="28" rx="8" fill="#E0E7FF"/>
   <text x="40" y="192" font-size="12" font-weight="bold" fill="#1E40AF">■ 2. LED 点灯・色判定 専用パラメータ（スライダー即時連動）</text>
-  <text x="40" y="244" font-size="11.5" fill="#334155">期待する LED 色:</text>
-  <rect x="206" y="228" width="234" height="24" rx="4" fill="#FFFFFF" stroke="#94A3B8"/>
-  <text x="216" y="244" font-size="11.5" fill="#0F172A">Green（緑点灯）</text>
-  <text x="428" y="244" font-size="10" fill="#64748B">▼</text>
-  <text x="40" y="278" font-size="11.5" fill="#334155">最小点灯強度 (0-255):</text>
-  <rect x="206" y="262" width="68" height="24" rx="4" fill="#FFFFFF" stroke="#94A3B8"/>
-  <text x="240" y="278" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">70.0</text>
-  <line x1="285" y1="274" x2="440" y2="274" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round"/>
-  <line x1="285" y1="274" x2="328" y2="274" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="328" cy="274" r="7" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
-  <text x="40" y="312" font-size="11.5" fill="#334155">色優勢マージン (0-200):</text>
-  <rect x="206" y="296" width="68" height="24" rx="4" fill="#FFFFFF" stroke="#94A3B8"/>
-  <text x="240" y="312" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">15.0</text>
-  <line x1="285" y1="308" x2="440" y2="308" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round"/>
-  <line x1="285" y1="308" x2="308" y2="308" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
-  <circle cx="308" cy="308" r="7" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="40" y="232" font-size="11.5" fill="#334155">期待する LED 色:</text>
+  <rect x="206" y="216" width="234" height="24" rx="4" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="216" y="232" font-size="11.5" fill="#0F172A">Green（緑点灯）/ RGB (Custom)</text>
+  <text x="428" y="232" font-size="10" fill="#64748B">▼</text>
+  <text x="40" y="264" font-size="11" fill="#334155">RGB:</text>
+  <text x="78" y="264" font-size="10.5" fill="#DC2626">R:</text>
+  <rect x="94" y="248" width="48" height="22" rx="3" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="118" y="263" font-size="10.5" font-weight="bold" fill="#0F172A" text-anchor="middle">22</text>
+  <text x="150" y="264" font-size="10.5" fill="#16A34A">G:</text>
+  <rect x="166" y="248" width="48" height="22" rx="3" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="190" y="263" font-size="10.5" font-weight="bold" fill="#0F172A" text-anchor="middle">163</text>
+  <text x="222" y="264" font-size="10.5" fill="#2563EB">B:</text>
+  <rect x="238" y="248" width="48" height="22" rx="3" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="262" y="263" font-size="10.5" font-weight="bold" fill="#0F172A" text-anchor="middle">74</text>
+  <rect x="296" y="247" width="76" height="24" rx="4" fill="#EFF6FF" stroke="#3B82F6"/>
+  <text x="334" y="263" font-size="10.5" font-weight="bold" fill="#1D4ED8" text-anchor="middle">Sample</text>
+  <text x="40" y="296" font-size="11.5" fill="#334155">最小点灯強度 (0-255):</text>
+  <rect x="206" y="280" width="68" height="24" rx="4" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="240" y="296" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">70.0</text>
+  <line x1="285" y1="292" x2="440" y2="292" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round"/>
+  <line x1="285" y1="292" x2="328" y2="292" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="328" cy="292" r="7" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
+  <text x="40" y="330" font-size="11.5" fill="#334155">色優勢マージン (0-200):</text>
+  <rect x="206" y="314" width="68" height="24" rx="4" fill="#FFFFFF" stroke="#94A3B8"/>
+  <text x="240" y="330" font-size="11.5" font-weight="bold" fill="#0F172A" text-anchor="middle">15.0</text>
+  <line x1="285" y1="326" x2="440" y2="326" stroke="#CBD5E1" stroke-width="4" stroke-linecap="round"/>
+  <line x1="285" y1="326" x2="308" y2="326" stroke="#2563EB" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="308" cy="326" r="7" fill="#FFFFFF" stroke="#2563EB" stroke-width="2.5"/>
 
-  <rect x="38" y="370" width="406" height="36" rx="5" fill="#FEFCE8" stroke="#FDE047"/>
-  <text x="48" y="392" font-size="10.5" fill="#854D0E">💡 期待色の主成分 &gt;= 最小点灯強度 かつ 他成分との差 &gt;= 色優勢マージン で OK</text>
+  <rect x="38" y="366" width="406" height="40" rx="5" fill="#FEFCE8" stroke="#FDE047"/>
+  <text x="48" y="384" font-size="10" fill="#854D0E">💡 RGB 数値直接入力 / Sample 取込 / 右側グラフのドラッグ指定に対応</text>
+  <text x="48" y="399" font-size="10" fill="#854D0E">   適用ボタンで Excel シート (Vis_CheckColor) へ自動反映</text>
 
   <!-- 下部ボタン -->
   <rect x="26" y="428" width="136" height="30" rx="5" fill="#F1F5F9" stroke="#CBD5E1"/>
@@ -84,7 +97,7 @@
 
   <!-- 指標グラフ枠 (HSV カラーグラフ + スウォッチ + RGB ミニバー) -->
   <rect x="486" y="266" width="362" height="178" rx="6" fill="#1E293B" stroke="#475569"/>
-  <text x="500" y="284" font-size="11" font-weight="bold" fill="#93C5FD">HSV カラーグラフ（H リング ＋ S/V 三角形）＆ 実測色</text>
+  <text x="500" y="284" font-size="11" font-weight="bold" fill="#93C5FD">HSV カラーグラフ（H リング / S・V 三角形・カーソル直接操作可）</text>
 
   <!-- HSV カラーホイール (中心 cx=562, cy=352, 外径52, 内径40) -->
   <g transform="translate(562,352)">
